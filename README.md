@@ -1,35 +1,43 @@
-# Spotify Playlist Randomizer
+# Trivia Musical
 
-**Exploración musical mediante selección aleatoria.**
+**Un juego de cultura musical con un catálogo abierto a nuevas playlists.**
 
-![Estado](https://img.shields.io/badge/Estado-Experimento_histórico-64748B)
+![Estado](https://img.shields.io/badge/Estado-Proyecto_finalizado-167D68)
+![Progreso](https://img.shields.io/badge/Alcance_original-100%25-167D68)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-26364A)
 ![Spotify](https://img.shields.io/badge/Spotify-Web_API-1DB954)
 
 ## Sobre el proyecto
 
-Experimento web de selección aleatoria de canciones de una playlist de Spotify y consulta de sus metadatos. Explora la interacción con servicios musicales externos mediante una interfaz sencilla.
+Trivia Musical nació como un juego social basado en la selección aleatoria de canciones de Spotify y la visualización de sus metadatos. En lugar de depender de un banco cerrado de preguntas, utiliza playlists como fuente de contenido musical, permitiendo ampliar el catálogo sin preparar manualmente cada ronda.
 
-## Funcionalidades del código
+## Funcionalidades
 
-- Integración de un reproductor embebido de Spotify.
-- Selección aleatoria de una canción de una playlist.
-- Consulta de título, álbum, año y artistas.
-- Interfaz desarrollada con HTML, CSS y JavaScript.
-
-## Estructura
-
-| Archivo | Responsabilidad |
+| Módulo | Descripción |
 | --- | --- |
-| `index.html` | Interfaz y reproductor embebido |
-| `app.js` | Selección y consulta de canciones |
-| `style.css` | Estilos |
+| Catálogo musical | Canciones procedentes de una playlist de Spotify. |
+| Selección aleatoria | Elección de canciones para las rondas. |
+| Metadatos | Consulta del título, álbum, año de publicación y artistas. |
+| Reproductor | Integración de Spotify mediante un reproductor embebido. |
 
-## Nota técnica
+## Tecnología
 
-Repositorio histórico. La integración original de autenticación con Spotify requiere revisión antes de reutilizarse en producción. No se garantiza su funcionamiento actual.
+HTML5, CSS3, JavaScript y Spotify Web API.
 
-Si te interesa una herramienta musical más reciente, visita [SWYPR](https://github.com/alexlato18/swypr).
+```mermaid
+flowchart LR
+    A[Playlist de Spotify] --> B[Selección aleatoria]
+    B --> C[Consulta de metadatos]
+    C --> D[Interfaz de juego]
+```
+
+## Estado del proyecto
+
+**Finalizado · 100 % del alcance original.**
+
+El proyecto funcionó como herramienta independiente y su concepto de juego musical se integró posteriormente en PEB. Por ello, su desarrollo independiente se da por cerrado.
+
+Este repositorio conserva la implementación histórica. Para ejecutarla hoy puede ser necesario adaptar la autenticación y configuración a los requisitos actuales de Spotify.
 
 ---
 
